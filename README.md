@@ -4,7 +4,7 @@
 Play as Geekaboo, hop from repeater to repeater, hack the firewalls and take down
 **the Evil Spammer** before his spam buries the Mesh for good.
 
-![The boss fight: the Evil Spammer spits fans of message bubbles](docs/screenshots/boss-fight.gif)
+![The boss fight: the Evil Spammer spits fans of message bubbles](docs/screenshots/title.png)
 
 An SDC Crew production, 2026 · Original idea: **Geekaboo**
 
