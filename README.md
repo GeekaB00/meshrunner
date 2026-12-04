@@ -6,7 +6,7 @@ Play as Geekaboo, hop from repeater to repeater, hack the firewalls and take dow
 
 ![The boss fight: the Evil Spammer spits fans of message bubbles](docs/boss-fight.gif)
 
-An SDC Crew production, 2026 · Original idea: **Geekaboo** · Testing: **Meshgyver**
+An SDC Crew production, 2026 · Original idea: **Geekaboo**
 
 ---
 
